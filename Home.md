@@ -1,1 +1,1 @@
-The wiki page for the project is here https://code.google.com/p/serial-com-manager/w/list
+The wiki page for the project is here http://www.embeddedunveiled.com
